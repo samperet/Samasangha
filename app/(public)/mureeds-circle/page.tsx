@@ -26,6 +26,12 @@ const LINKS = [
     external: true,
   },
   {
+    label: "Video Collection",
+    description: "Recorded talks, chants, and gatherings on our YouTube channel.",
+    href: "https://www.youtube.com/@samasangha1733",
+    external: true,
+  },
+  {
     label: "Weekly Practice Link (9AM EDT)",
     description: "Join the Tuesday morning practice gathering online.",
     href: "https://us02web.zoom.us/j/81957982405?pwd=UWFLNjZnY0hOMGJVWEV6MTkzaUFBdz09",
