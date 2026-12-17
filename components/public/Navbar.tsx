@@ -279,6 +279,19 @@ export default function Navbar() {
           >
             Retreats
           </Link>
+
+          <NavHeart />
+
+          {/* Mureeds */}
+          <Link
+            href="/mureeds-circle"
+            className="font-serif transition-colors duration-200"
+            style={{ ...DESKTOP_ITEM }}
+            onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--crimson-700)")}
+            onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--ink-800)")}
+          >
+            Mureeds
+          </Link>
         </div>
 
         {/* Mobile, menu listed inline, no hamburger. Large text and roomy
@@ -297,6 +310,8 @@ export default function Navbar() {
           <Link href="/teachings/music/albums" className="font-serif" style={MOBILE_ITEM}>Albums</Link>
           <NavHeart />
           <Link href="/events/upcoming" className="font-serif" style={MOBILE_ITEM}>Retreats</Link>
+          <NavHeart />
+          <Link href="/mureeds-circle" className="font-serif" style={MOBILE_ITEM}>Mureeds</Link>
         </nav>
       </header>
 
