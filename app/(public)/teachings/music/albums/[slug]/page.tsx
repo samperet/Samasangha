@@ -51,7 +51,6 @@ export default async function AlbumPage({ params }: { params: Promise<{ slug: st
           description: album.description,
           coverUrl: album.coverUrl,
           year: album.year,
-          buyUrl: album.buyUrl,
           tracks: album.tracks.map((t) => ({
             id: t.id,
             title: t.title,

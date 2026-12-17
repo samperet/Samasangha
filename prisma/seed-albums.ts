@@ -23,7 +23,6 @@ const albums: SeedAlbum[] = [
     description:
       "Devotional chants from around the world. This musical compilation invokes our common humanity and the ever-flowing blessing to all. Many of these chants are drawn from our favorite Sufi Dances of Universal Peace, a legacy from American Sufi mystic, Samuel Lewis.",
     cover: "/music/covers/in-peace-a-call-to-unity.webp",
-    buyUrl: "https://northeastsufis.org/in-peace-a-call-to-unity/",
     tracks: [
       { title: "Quan Zeon Bosai", file: "01-quan-zeon-bosai.m4a", duration: 216 },
       { title: "Beauty Way", file: "02-beauty-way.m4a", duration: 201 },
@@ -47,7 +46,6 @@ const albums: SeedAlbum[] = [
     description:
       "This beautiful collection of devotional songs was inspired by remembrance of loved ones. All songs are composed by Abraham Sussman.",
     cover: "/music/covers/voice-of-the-heart-remembering.png",
-    buyUrl: "https://northeastsufis.org/voice-of-the-heart-remembering-2/",
     tracks: [
       { title: "Coming Home", file: "01-coming-home.m4a", duration: 212 },
       { title: "Breath of God", file: "02-breath-of-god.m4a", duration: 192 },
@@ -70,7 +68,6 @@ const albums: SeedAlbum[] = [
       "Songs and chants celebrating the waters of life, offered by Halima, Abraham, and friends from the SamaSangha community.",
     cover: "/music/covers/waters-of-life.png",
     year: 2022,
-    buyUrl: "https://northeastsufis.org/waters-of-life/",
     tracks: [
       { title: "KC Bismillah, Halima Sussman", file: "01-kc-bismillah-halima-sussman-fattah-kriner-dance.m4a", duration: 174 },
       { title: "My Lord Is a Rock, Allaudin Ottinger", file: "02-my-lord-is-a-rock-allaudin-ottinger-zubeida-mitten-lewis.m4a", duration: 312 },
@@ -94,7 +91,6 @@ const albums: SeedAlbum[] = [
     description:
       "All songs composed by Maitreya Jon Stevens, performed by Abraham, Halima, and friends of the Northeast Sufi community.",
     cover: "/music/covers/almighty-peace.png",
-    buyUrl: "https://northeastsufis.org/almighty-peace/",
     tracks: [
       { title: "Zikr of the Groove", file: "01-zikr-of-the-groove-feat-halima-sophya-wendy-arif-nuradin-pre.m4a", duration: 232 },
       { title: "Butter Zikr", file: "02-butter-zikr-feat-abraham-halima-nuradin-arif-stan.m4a", duration: 399 },
@@ -113,7 +109,6 @@ const albums: SeedAlbum[] = [
     description: "Chants and healing music offered by SamaSangha",
     cover: "/music/covers/healing-love.png",
     year: 2025,
-    buyUrl: "https://northeastsufis.org/healing-love/",
     tracks: [
       { title: "Mother of Compassion (Kwan Zeon Bosal)", file: "01-mother-of-compassion.m4a", duration: 216 },
       { title: "Fatima's Gift", file: "02-fatima-s-gift.m4a", duration: 296 },
@@ -137,7 +132,6 @@ const albums: SeedAlbum[] = [
       "With Pir Shabda Kahn & Friends. Recorded live in Boston, April 2002, a joyous collection of devotional chant and zikrs recorded during a SAMA retreat, with over 70 live voices and hearts joining in. Full album available by donation.",
     cover: "/music/covers/zikr-of-the-heart.jpeg",
     year: 2002,
-    buyUrl: "https://northeastsufis.org/zikr-of-the-heart/",
     tracks: [{ title: "Album Sample", file: "01-album-sample.mp3", duration: 112 }],
   },
   {
@@ -146,7 +140,6 @@ const albums: SeedAlbum[] = [
     description:
       "The Way of the Spiritual Traveller, a musical journey from the mystical traditions of the Middle East. A collaboration of Neil Douglas-Klotz, Abraham Sussman and friends, following the modern pilgrim's progress through the peaks and valleys of the spiritual path.",
     cover: "/music/covers/the-bridge.webp",
-    buyUrl: "https://northeastsufis.org/albums/",
     tracks: [
       { title: "The Shepherd of Ripeness", file: "01-the-shepherd-of-ripeness.m4a", duration: 204 },
       { title: "The World Is a Bridge", file: "02-the-world-is-a-bridge.m4a", duration: 260 },
@@ -167,7 +160,6 @@ const albums: SeedAlbum[] = [
     description:
       "A Modern Oratorio inspired by the shared creation stories of the Middle East. A musical collaboration of Saadi Neil Douglas-Klotz, Abraham Sussman & friends, a meditation on Creation drawn from the Hebrew and Christian Bibles and the Quran, including the melodies of Saadi's Genesis Meditations cycle.",
     cover: "/music/covers/beginnings.webp",
-    buyUrl: "https://northeastsufis.org/voice-of-the-heart-remembering/",
     tracks: [
       { title: "The Creative Word Resounding: Bereshita Itawa", file: "01-the-creative-word-resounding-bereshita-itawa.m4a", duration: 199 },
       { title: "The Story Begins: Bereshith Bara Elohim", file: "02-the-story-begins-bereshith-bara-elohim.m4a", duration: 188 },
